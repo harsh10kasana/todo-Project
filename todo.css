@@ -1,0 +1,82 @@
+*{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container {
+    background-color: rgb(168, 170, 170);
+    width: 310px;
+    height: 400px;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-left: 20px;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.heading{
+    display: flex;
+    justify-content: center;
+}
+input[type="text"]{
+    border-radius: 20px;
+    border: 0;
+    height: 20px;
+    width: 230px;
+    cursor: pointer;
+    padding: 5px;
+    padding-left: 10px;
+    border-right: 0cap;
+    border-top-right-radius: 0%;
+    border-bottom-right-radius: 0%;
+    font-size: 15px;
+}
+input[type="text"]:focus {
+    outline: none;
+}
+.input{
+    display: flex;
+}
+.add {
+    border: 0;
+    width: 40px;
+    border-radius: 20px;
+    border-bottom-left-radius: 0%;
+    border-top-left-radius: 0%;
+    cursor: pointer; 
+}
+.add:hover{
+    background-color: rgb(153, 155, 155);
+}
+
+.task{
+    margin: 7px;
+    width: 89%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.completed .textname{
+
+    text-decoration: line-through;
+    
+}
+.dltbutton{
+    background-color: rgb(168, 170, 170);
+    border: 0;
+
+}
+.dltbutton:hover {
+    background-color: #b0b0b0;
+    cursor: pointer;
+}
+.cbox {
+    width: 220px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;   
+}
